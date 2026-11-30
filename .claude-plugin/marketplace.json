@@ -1,0 +1,11 @@
+﻿{
+  "name": "elliot-qa",
+  "owner": { "name": "Elliot Systems QA" },
+  "plugins": [
+    {
+      "name": "qa-author",
+      "source": "./qa-author-plugin",
+      "description": "End-to-end QA agent: ClickUp -> Slack build gate -> GitHub PR/spec -> test cases -> feedback loop."
+    }
+  ]
+}

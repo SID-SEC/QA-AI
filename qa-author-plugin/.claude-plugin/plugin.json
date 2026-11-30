@@ -1,0 +1,7 @@
+﻿{
+  "name": "qa-author",
+  "version": "1.0.0",
+  "description": "Self-improving QA orchestrator: ClickUp ticket analysis, Slack build gate, GitHub PR/spec synthesis, manual test case design and execution, with a persistent feedback loop.",
+  "author": { "name": "Elliot Systems QA" },
+  "keywords": ["qa", "clickup", "slack", "github", "testing"]
+}

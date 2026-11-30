@@ -1,0 +1,5 @@
+config/team_config.md
+.mcp.json
+.claude/settings.local.json
+sessions/
+*.env
